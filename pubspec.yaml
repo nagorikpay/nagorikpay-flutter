@@ -1,0 +1,22 @@
+name: nagorikpay
+description: NagorikPay payment gateway for Flutter — accept bKash, Nagad, Rocket, Upay and bank payments in Bangladesh.
+version: 1.0.0
+homepage: https://nagorikpay.com
+repository: https://github.com/nagorikpay/nagorikpay-flutter
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.0
+  webview_flutter: ^4.7.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
